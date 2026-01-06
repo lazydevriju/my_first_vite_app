@@ -1,0 +1,1 @@
+export const APP_LOGO_URL = "https://img.pikbest.com/png-images/20241102/-22classic-restaurant-logo-with-chef-icon-22_11048989.png!sw800";
